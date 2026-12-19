@@ -23,3 +23,13 @@ def test_manual_calculation():
     result, method = interpolate([1, 3], [5, 9], 2)
     assert result == pytest.approx(7)
     assert method == "interpolation"
+
+def test_real_project_missing_value():
+    result, method = interpolate(
+        [11, 13],
+        [2.7863, 2.7064],
+        12
+    )
+
+    assert result == pytest.approx(2.74635)
+    assert method == "interpolation"
