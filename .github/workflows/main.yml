@@ -18,7 +18,7 @@ jobs:
           python-version: "3.12"
 
       - name: Install pytest
-       run: pip install pytest numpy matplotlib
+        run: pip install pytest numpy matplotlib
 
       - name: Run tests
         run: python -m pytest
